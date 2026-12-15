@@ -1,6 +1,6 @@
 # Retail Inventory Stockout Risk & Forecast Accuracy (2022–2024)
 
-**Interactive Dashboard:** [View on Tableau Public](https://tableau.com)
+**Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/zareef.iqbal7239/viz/retail_inventory_dashboard/Retail_Inventory_Dashboard)
 
 ![Retail Inventory Stockout Risk and Forecast Accuracy Dashboard](visuals/retail_inventory_dashboard.png)
 
@@ -8,7 +8,7 @@
 Acting as a junior data analyst supporting a retail operations team, I evaluated daily store-level inventory, demand forecasts, sales, and replenishment orders across five product categories and four regions. The goal was to pinpoint which category, region, and season combinations carry the highest stockout risk and forecast error so buyers can prioritize safety-stock adjustments before peak demand.
 
 ## 2. Data Sources & ROCCC Evaluation
-- **Source:** [Retail Store Inventory Forecasting Dataset (Kaggle)](https://kaggle.com) (`raw_data/retail_store_inventory.csv`)
+- **Source:** [Retail Store Inventory Forecasting Dataset (Kaggle)](https://www.kaggle.com/datasets/anirudhchauhan/retail-store-inventory-forecasting-dataset) (`raw_data/retail_store_inventory.csv`)
 - **Scope:** 73,100 daily records covering January 1, 2022 through January 1, 2024 across 15 fields (`Clothing`, `Electronics`, `Furniture`, `Groceries`, and `Toys` across `North`, `South`, `East`, and `West`).
 - **ROCCC Check:**
   - **Reliable & Original:** Internally consistent schema with zero missing values or duplicate rows, though values are synthetically generated rather than live POS logs.
